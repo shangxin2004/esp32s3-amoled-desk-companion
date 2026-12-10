@@ -4,6 +4,18 @@
 
 ---
 
+## 实拍展示
+
+| 主仪表盘 | 电脑控制台 | 我的设备 |
+| :---: | :---: | :---: |
+| <img src="assets/01_dashboard.jpg" width="240" alt="主仪表盘" /> | <img src="assets/02_console.jpg" width="240" alt="电脑控制台" /> | <img src="assets/03_devices.jpg" width="240" alt="我的设备" /> |
+
+| 多任务切换 | 下拉快捷面板 |
+| :---: | :---: |
+| <img src="assets/04_multitask.jpg" width="240" alt="多任务切换" /> | <img src="assets/05_quickpanel.jpg" width="240" alt="下拉快捷面板" /> |
+
+---
+
 ## 核心特性
 
 - **4 页左右滑动桌面 UI**：
