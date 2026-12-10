@@ -1,0 +1,26 @@
+# ESP-IDF 构建产物与本地配置
+build/
+managed_components/
+dependencies.lock
+sdkconfig
+sdkconfig.old
+
+# 本地备份与临时文件
+*.bak
+*.orig
+*.log
+*.swp
+.DS_Store
+Thumbs.db
+
+# 本地隐私配置文件（请使用 *.example.txt 模板）
+wifi.txt
+mqtt.txt
+bemfa.txt
+.env
+
+# Python 缓存
+__pycache__/
+*.pyc
+.venv/
+venv/

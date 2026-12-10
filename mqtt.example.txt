@@ -1,0 +1,8 @@
+# 自定义 MQTT 中转配置（可选，复制到 TF 卡根目录 /sdcard/mqtt.txt 生效）
+# 不配置时默认使用 broker.emqx.io:1883，前缀 phoneui
+# 实际主题自动按芯片 MAC 生成：
+#   订阅状态: <prefix>/<chip_id>/state
+#   发布命令: <prefix>/<chip_id>/cmd
+host=broker.emqx.io
+port=1883
+prefix=phoneui

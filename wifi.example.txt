@@ -1,0 +1,2 @@
+# 每行一个 Wi-Fi: SSID,密码
+Your_SSID,Your_Password
