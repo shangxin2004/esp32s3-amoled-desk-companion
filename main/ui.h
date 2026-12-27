@@ -9,7 +9,7 @@ extern "C" {
 #endif
 
 typedef struct {
-    uint8_t  acc;            /* 1=1198, 2=伤心巨龙 */
+    uint8_t  acc;            /* 1=主项, 2=次项 */
     int32_t  rem;            /* 剩余积分 */
     int32_t  days;           /* 距离到期天数 */
 } wb_exp_t;
@@ -39,8 +39,8 @@ typedef struct {
     int64_t  agy_wk_reset;   /* 旧版兼容：副进度重置时间戳(秒)，-1 = 未知 */
     int8_t   vpn_on;         /* VPN 状态：-1=未知，0=未连接，1=已连接 */
     int32_t  vpn_ms;         /* Google 延迟 ms，-1 = 未知 */
-    bool     task_xianyu;    /* 闲鱼好价日报 */
-    bool     task_oa;        /* 吉大 OA */
+    bool     task_xianyu;    /* 扩展布尔标志 1 */
+    bool     task_oa;        /* 扩展布尔标志 2 */
     char     pc_mode[24];    /* 电脑电源模式，如"安静模式" */
     float    pc_power_w;     /* 整机功率 W */
     bool     pc_mon_off;     /* 电脑显示器熄屏状态 */
@@ -104,6 +104,7 @@ void ui_remote_set_screen(bool on, int brightness_pct); /* 远程(如巴法云/�
 void ui_remote_get_screen_state(bool *on, int *brightness_pct);
 void ui_remote_push_note(const ui_note_t *n);          /* 跨线程无锁投递灵动岛提醒 */
 uint32_t ui_get_heartbeat(void);                   /* LVGL 主线程 50ms 心跳计数（供独立看门狗监测死锁） */
+void ui_shot_select_view(const char *view);        /* 截图辅助：切换目标页面/面板并唤醒屏幕 */
 
 #ifdef __cplusplus
 }

@@ -5,6 +5,7 @@
 #include "esp_log.h"
 #include "esp_spiffs.h"
 #include "ui.h"
+#include "screen_shot.h"
 #include "bridge_rx.h"
 #include "pmu.h"
 #include "wifi.h"
@@ -61,6 +62,7 @@ void app_main(void)
     bsp_display_unlock();
 
     wifi_start();
+    screen_shot_init(disp);
 
     pmu_start();
     udp_rx_start();          /* 先开 UDP：qmi 的遥测走本通道 */
